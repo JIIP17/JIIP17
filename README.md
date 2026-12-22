@@ -1,32 +1,78 @@
-# Jose Luis Lipa Cerna
+<p align="right"><a href="README.en.md">English</a></p>
 
-**Ingeniero Mecatrónico · Científico de Datos · IA aplicada e IoT** — Lima, Perú
+<a href="https://crenlx.com"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="img/portada-es-movil.webp"><source media="(prefers-reduced-motion: reduce)" srcset="img/portada-es.webp"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" type="image/avif" srcset="img/portada-es-movil.avif"><source type="image/avif" srcset="img/portada-es.avif"><img src="img/portada-es.webp" width="100%" alt="Jose Luis Lipa Cerna, ingeniero mecatrónico. El logo de CRAFTENGINE, una esfera de bloques azules, se abre y muestra lo que hago: páginas web, chatbots, datos e IA, CAD y 3D, electrónica e IoT."></picture></a>
 
-Construyo sistemas que unen datos, inteligencia artificial y hardware: modelos predictivos en producción, agentes de IA que funcionan en local y dispositivos IoT con machine learning embebido.
+<p align="center">
+<a href="https://crenlx.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/boton-crenlx-oscuro.svg"><img src="img/boton-crenlx-claro.svg" height="42" alt="crenlx.com"></picture></a>
+<a href="https://www.linkedin.com/in/jolulice"><picture><source media="(prefers-color-scheme: dark)" srcset="img/boton-linkedin-oscuro.svg"><img src="img/boton-linkedin-claro.svg" height="42" alt="LinkedIn"></picture></a>
+<a href="https://cernextec.com/es"><picture><source media="(prefers-color-scheme: dark)" srcset="img/boton-cernext-oscuro.svg"><img src="img/boton-cernext-claro.svg" height="42" alt="Cernext"></picture></a>
+</p>
 
-- 🔭 Fundador de **CRAFTENGINE** ([crenlx.com](https://crenlx.com)): webs, chatbots de WhatsApp con IA, tableros de Power BI y prototipos IoT para empresas.
-- 📄 Tesis y artículo sobre mantenimiento predictivo de motores de inducción con análisis de corriente y machine learning en un ESP32-S3 (artículo en evaluación en la revista *Inteligencia Artificial* de IBERAMIA).
-- 📊 Antes: modelos de priorización de cobranza sobre millones de registros.
-- 🚚 Antes: soporte técnico de una flota de más de 50 vehículos autónomos L4 en el Puerto de Chancay.
+Soy ingeniero mecatrónico y científico de datos, y vivo en Lima. **[CRENLX · CRAFTENGINE](https://crenlx.com)** es mi empresa: páginas web, chatbots de WhatsApp, tableros de datos, prototipos electrónicos, diseño CAD e impresión 3D. También soy socio de **[Cernext](https://cernextec.com/es)**, una agencia de desarrollo web y automatización.
 
-> **English.** Mechatronics engineer and data scientist based in Lima, Peru. I build predictive models, local AI agents and IoT devices with embedded machine learning. Founder of CRAFTENGINE.
+<a href="https://crenlx.com/#como-se-construye"><picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="img/sensor-es-movil.svg"><img src="img/sensor-es.svg" width="100%" alt="Un sensor de campo se separa pieza por pieza: el panel solar, el bisel y la junta que lo cierran al agua, la placa, la batería y la sonda. Después se arma y manda su señal."></picture></a>
 
-## Proyectos
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="img/titulo-construyo-es-oscuro.svg"><img src="img/titulo-construyo-es-claro.svg" alt="Lo que construyo"></picture></h3>
 
-| Proyecto | Qué es | Stack |
-|---|---|---|
-| **[motor-priorizacion](https://github.com/JIIP17/motor-priorizacion)** | A qué cuenta llamar primero y a qué teléfono: propensión de pago, uplift (T-Learner), validación mes a mes y curva de ganancia. Corre completo con datos sintéticos | Python, scikit-learn, XGBoost |
-| **[analitica-cobranza](https://github.com/JIIP17/analitica-cobranza)** | Las herramientas del día a día detrás de ese motor: cargas a MySQL, dashboards, KPI y scoring de teléfonos. Código real, anonimizado | Python, MySQL, Flask, Docker, PowerShell |
-| **[soporte-flota-ssh](https://github.com/JIIP17/soporte-flota-ssh)** | Soporte remoto de equipos Linux embebidos: reinicios, logs CAN y diagnósticos por SSH con un botón | Python/GTK, C, Bash, PowerShell |
-| **[clasificador-fresas-cnn](https://github.com/JIIP17/clasificador-fresas-cnn)** | Calidad de fresas con cámara y transferencia de aprendizaje; compara cuatro redes y envía la decisión a un Arduino | TensorFlow/Keras, OpenCV, Arduino |
-| **[crenlx.com](https://crenlx.com)** | Web de mi empresa, en producción | Next.js, TypeScript, Cloudflare Pages |
+Toca cualquiera para ver más.
 
-## Stack
+<p align="center">
+<a href="https://crenlx.com/servicios#servicio-web"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/paginas-es.webp"><source type="image/avif" srcset="img/paginas-es.avif"><img src="img/paginas-es.webp" width="410" alt="Páginas web: rápidas, y se ven bien en el celular"></picture></a>
+<a href="https://crenlx.com/chatbot-whatsapp"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/chat-es.webp"><source type="image/avif" srcset="img/chat-es.avif"><img src="img/chat-es.webp" width="410" alt="Chatbot de WhatsApp: cotiza una pieza 3D y toma el pedido"></picture></a>
+<a href="https://crenlx.com/proyectos#clasificador-fresas"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/fresas-es.webp"><source type="image/avif" srcset="img/fresas-es.avif"><img src="img/fresas-es.webp" width="410" alt="Visión artificial: una cámara detecta la fresa con moho al pasar"></picture></a>
+<a href="https://crenlx.com/proyectos#contador-huevos"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/huevos-es.webp"><source type="image/avif" srcset="img/huevos-es.avif"><img src="img/huevos-es.webp" width="410" alt="Contador de huevos: cada huevo recibe su número mientras pasa por la cinta"></picture></a>
+<a href="https://crenlx.com/servicios#servicio-iot"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/iot-es.webp"><source type="image/avif" srcset="img/iot-es.avif"><img src="img/iot-es.webp" width="410" alt="Electrónica e IoT: la placa mide y la lectura aparece en el celular"></picture></a>
+<a href="https://crenlx.com/proyectos#monitor-ambiental"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/agua-es.webp"><source type="image/avif" srcset="img/agua-es.avif"><img src="img/agua-es.webp" width="410" alt="Control de nivel de agua: avisa y maneja la bomba del tanque"></picture></a>
+<a href="https://crenlx.com/proyectos#mantenimiento-predictivo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/motores-es.webp"><source type="image/avif" srcset="img/motores-es.avif"><img src="img/motores-es.webp" width="410" alt="Mantenimiento predictivo: escucha la corriente del motor sin detenerlo"></picture></a>
+<a href="https://crenlx.com/dashboards-power-bi"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/datos-es.webp"><source type="image/avif" srcset="img/datos-es.avif"><img src="img/datos-es.webp" width="410" alt="Tableros de datos: de papeles y Excel a un tablero que se actualiza"></picture></a>
+<a href="https://crenlx.com/servicios#servicio-cad"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/cad-es.webp"><source type="image/avif" srcset="img/cad-es.avif"><img src="img/cad-es.webp" width="410" alt="Diseño CAD: un reductor de engranajes que se abre y muestra sus piezas"></picture></a>
+<a href="https://crenlx.com/impresion-3d"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/3d-es.webp"><source type="image/avif" srcset="img/3d-es.avif"><img src="img/3d-es.webp" width="410" alt="Impresión 3D: una impresora fabrica varias piezas a la vez"></picture></a>
+</p>
 
-**Datos e IA:** Python · pandas · scikit-learn · XGBoost · SQL/MySQL · Power BI · LLMs · RAG · Ollama<br>
-**Web y nube:** TypeScript · Next.js · Cloudflare (Pages, Workers) · Docker · AWS (RDS, S3) · Git<br>
-**Hardware:** ESP32 · Raspberry Pi · Arduino · PLC (TIA Portal) · Linux embebido · impresión 3D
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="img/titulo-web-es-oscuro.svg"><img src="img/titulo-web-es-claro.svg" alt="Mi página web"></picture></h3>
 
-## Contacto
+En [crenlx.com](https://crenlx.com) muestro lo que vendo y los casos que ya hice. Está hecha con Next.js y TypeScript y publicada en Cloudflare.
 
-[LinkedIn](https://www.linkedin.com/in/jolulice) · [crenlx.com](https://crenlx.com)
+<a href="https://crenlx.com"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="img/web-movil.webp"><source media="(prefers-reduced-motion: reduce)" srcset="img/web.webp"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" type="image/avif" srcset="img/web-movil.avif"><source type="image/avif" srcset="img/web.avif"><img src="img/web.webp" width="100%" alt="Recorrido por crenlx.com: la portada, el sensor que se separa en piezas, una tarjeta de servicio que se gira, el formulario de contacto y el paso del modo oscuro al claro"></picture></a>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="img/titulo-juego-es-oscuro.svg"><img src="img/titulo-juego-es-claro.svg" alt="Juega un rato"></picture></h3>
+
+Hice un juego de un solo botón con las piezas del sensor de mi web. Funciona en la computadora y en el celular. **[Jugar](https://jiip17.github.io/arma-el-sensor/)**
+
+<a href="https://jiip17.github.io/arma-el-sensor/"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="img/juego-es-movil.webp"><source media="(prefers-reduced-motion: reduce)" srcset="img/juego-es.webp"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" type="image/avif" srcset="img/juego-es-movil.avif"><source type="image/avif" srcset="img/juego-es.avif"><img src="img/juego-es.webp" width="100%" alt="Arma el sensor: las piezas caen una por una sobre la barra hasta completar el sensor, que manda su señal y hace brotar el campo"></picture></a>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="img/titulo-codigo-es-oscuro.svg"><img src="img/titulo-codigo-es-claro.svg" alt="Código abierto"></picture></h3>
+
+Cuatro proyectos publicados, con su código y su explicación.
+
+<p align="center">
+<a href="https://github.com/JIIP17/motor-priorizacion"><img src="img/repo-motor-es.svg" width="410" alt="Motor de priorización: ordena las cuentas para saber a quién llamar primero. En datos sintéticos, el 20 % mejor puntuado reúne al 61 % de los que pagan"></a>
+<a href="https://github.com/JIIP17/analitica-cobranza"><img src="img/repo-analitica-es.svg" width="410" alt="Analítica de cobranza: los archivos entran a la base de datos y salen como un tablero diario"></a>
+<a href="https://github.com/JIIP17/soporte-flota-ssh"><img src="img/repo-flota-es.svg" width="410" alt="Soporte de flota por SSH: reinicia varios vehículos a la vez"></a>
+<a href="https://github.com/JIIP17/clasificador-fresas-cnn"><img src="img/repo-fresas-es.svg" width="410" alt="Clasificador de fresas: separa las sanas de las golpeadas o con moho"></a>
+</p>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="img/titulo-sobre-es-oscuro.svg"><img src="img/titulo-sobre-es-claro.svg" alt="Sobre mí"></picture></h3>
+
+**Experiencia**
+
+- **Fundador de CRENLX**, desde abril de 2025.
+- **Científico de datos** en una empresa de cobranza, de mayo a noviembre de 2026. Modelos de priorización y tableros sobre millones de registros.
+- **Gestor de flota** en el Puerto de Chancay, de abril de 2025 a febrero de 2026. Más de 50 vehículos autónomos L4.
+
+**Investigación**
+
+- **Tesis de Ingeniería Mecatrónica** (UTP, 2026): *Diseño de un sistema embebido para el mantenimiento predictivo de motores de inducción mediante análisis de corriente y machine learning*. El artículo está en evaluación en *Inteligencia Artificial*, la revista de IBERAMIA.
+- **Trabajo de bachiller** (UTP, 2024): detección temprana de hongos en fresas con machine learning.
+
+**Con qué trabajo**
+
+- **Datos e IA:** Python, pandas, scikit-learn, XGBoost, SQL/MySQL, Power BI, LLM, RAG, Ollama
+- **Web y nube:** TypeScript, Next.js, Cloudflare, Docker, AWS (RDS, S3), Git
+- **Hardware:** ESP32, Raspberry Pi, Arduino, PLC (TIA Portal), Linux embebido, CAD, impresión 3D
+
+**Certificados (2024):** Python Intermedio, SQL Server, Power BI Intermedio y Gestión de Proyectos (UNI) · Sistemas de Automatización y Control (UTP)
+
+**Lo próximo que voy a publicar:** el código de mi tesis sobre motores, un agente de IA que corre en tu propia computadora, piezas 3D escritas en código y un buscador de licitaciones y empleos.
+
+¿Tienes algo que medir, automatizar o construir? Escríbeme desde [crenlx.com](https://crenlx.com) o por [LinkedIn](https://www.linkedin.com/in/jolulice).
